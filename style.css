@@ -1,0 +1,122 @@
+/* Modern Neon Space Theme */
+body {
+    background-color: #081b29;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.container {
+    background: #112233;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 217, 255, 0.2);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    border: 1px solid #00d9ff;
+}
+
+h1 {
+    margin: 0 0 5px 0;
+    color: #00d9ff;
+    font-size: 28px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.subtitle {
+    color: #6c757d;
+    font-size: 12px;
+    margin-bottom: 20px;
+    letter-spacing: 0.5px;
+}
+
+.mode-selection {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.mode-btn {
+    padding: 8px 16px;
+    border: 1px solid #00d9ff;
+    border-radius: 8px;
+    background: transparent;
+    color: #00d9ff;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.mode-btn.active, .mode-btn:hover {
+    background: #00d9ff;
+    color: #081b29;
+    box-shadow: 0 0 10px #00d9ff;
+}
+
+.status {
+    font-size: 18px;
+    margin-bottom: 20px;
+    font-weight: 500;
+    color: #e0e0e0;
+    height: 25px;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 10px;
+    width: 300px;
+    height: 300px;
+    margin: 0 auto 25px auto;
+}
+
+.cell {
+    background: #0f3460;
+    border: 1px solid #3a4f6d;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 42px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+    user-select: none;
+}
+
+.cell:hover {
+    background: #162447;
+    border-color: #00d9ff;
+}
+
+/* X (Red) and O (Blue) neon text */
+.cell.x { color: #ff4a5a; text-shadow: 0 0 10px #ff4a5a; }
+.cell.o { color: #00d9ff; text-shadow: 0 0 10px #00d9ff; }
+
+#restartBtn {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    background: #28a745;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 100%;
+}
+
+#restartBtn:hover {
+    background: #218838;
+    box-shadow: 0 0 12px #28a745;
+}
